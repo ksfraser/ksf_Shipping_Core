@@ -3,7 +3,7 @@
         'name' => 'ksf/ksf-shipping-core',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'ceee6e96211c92b19f4196ab0afbb5fddce3fa85',
+        'reference' => '0f34a3e3b5dcb6f807624d7c352a82a153114361',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(
@@ -24,7 +24,7 @@
         'ksf/ksf-shipping-core' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'ceee6e96211c92b19f4196ab0afbb5fddce3fa85',
+            'reference' => '0f34a3e3b5dcb6f807624d7c352a82a153114361',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(
